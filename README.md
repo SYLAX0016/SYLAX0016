@@ -15,4 +15,4 @@ I design and build reliable developer tools, multi-step AI agent workflows, and 
 
 #### Contact
 Open to remote roles and technical collaborations with AI agent teams (UTC-3).  
-[LinkedIn](https://www.linkedin.com/in/tu-usuario) · [Email](mailto:tu-email@ejemplo.com)
+[Email](mailto:almuagaston@gmail.com)
